@@ -67,19 +67,20 @@ También existen `POST /proveedores` y `GET /proveedores` para poder registrar p
 
 ![Leer artículos con la relación](capturas/leer_articulo_postman.jpeg)
 
-**Actualizar** — se modificó el precio y el stock del artículo con PUT:
+**Actualizar** — se modificó el precio y el stock del artículo con PUT y se verificó con un GET posterior:
 
 ![Actualizar artículo](capturas/actualizar_articulo_postman.jpeg)
 
-**Eliminar** — se eliminó el artículo con DELETE y se verificó con un GET posterior:
+![GET después de actualizar](capturas/leer_articulo_despues_postman.jpeg)
+
+**Eliminar** — se eliminó el artículo con DELETE:
 
 ![Eliminar artículo](capturas/eliminar_articulo_postman.jpeg)
 
-![GET después de eliminar](capturas/leer_articulo_despues_postman.jpeg)
 
 ## Despliegue en el VPS
 
-El proyecto se compiló en un `.jar` con Maven y se subió al VPS, donde corre en el puerto 8085 junto con las Actividades 1 y 2 (puertos 8081 y 8083). Las credenciales de la base de datos de producción no van en el `application.properties` del repositorio: se pasan como argumentos al ejecutar el jar en el servidor.
+El proyecto se compiló en un `.jar` con Maven y se subió al VPS, donde corre en el puerto 8085 junto con las Actividades 1 y 2 (puertos 8081 y 8083). Las credenciales de la base de datos en el archivo `application.properties` del repositorio se pasaron como argumentos al ejecutar el jar en el servidor.
 
 El proyecto está corriendo actualmente en el VPS y se puede probar desde cualquier navegador o cliente HTTP en los siguientes enlaces:
 
